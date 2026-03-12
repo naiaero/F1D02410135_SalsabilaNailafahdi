@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Perpustakaan Digital</h1>
+        <p>Jendela Dunia dalam Genggaman Anda</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#tentang">Beranda</a></li>
+            <li><a href="#koleksi">Koleksi Buku</a></li>
+            <li><a href="#daftar">Pendaftaran</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="tentang">
+            <h2>Selamat Datang di Perpustakaan Digital</h2>
+            <p>Kami menyediakan akses ke <b>ribuan e-book</b> secara gratis dan legal. Misi kami adalah meningkatkan literasi digital di seluruh lapisan masyarakat supaya informasi dapat diakses oleh siapa saja, di mana saja.</p>
+            
+            <img src="https://smkdrsutomo-tmg.sch.id/wp-content/uploads/2025/02/Perpustakaan-Sekolah.jpg" 
+                 alt="" 
+                 class="hero-image">
+        </section>
+
+        <section id="koleksi">
+            <h3>Daftar Koleksi Buku Populer</h3>
+            <p>Berikut adalah beberapa buku yang paling banyak dipinjam minggu ini:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Judul Buku</th>
+                        <th>Penulis</th>
+                        <th>Kategori</th>
+                        <th>Tersedia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Atomic Habits</td>
+                        <td>James Clear</td>
+                        <td>Self-Improvement</td>
+                        <td>Ya</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>The Psychology of Money</td>
+                        <td>Morgan Housel</td>
+                        <td>Self-Improvement</td>
+                        <td>Ya</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>The Sun Also Rises</td>
+                        <td>Ernest Hemingway</td>
+                        <td>Fiksi</td>
+                        <td>Tidak</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Across the River and into the Trees</td>
+                        <td>Ernest Hemingway</td>
+                        <td>Fiksi</td>
+                        <td>Ya</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Harry Potter Series</td>
+                        <td>J.K. Rowling</td>
+                        <td>Fantasi</td>
+                        <td>Ya</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="daftar">
+            <h3>Formulir Pendaftaran Anggota</h3>
+            <p>Daftar sekarang untuk mulai meminjam buku secara digital.</p>
+            
+            <div class="form-container">
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap:</label>
+                        <input type="text" id="nama" name="nama" required placeholder="Contoh: Salsabila Nailafahdi">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Aktif:</label>
+                        <input type="email" id="email" name="email" required placeholder="nama@gmail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Kata Sandi:</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lahir">Tanggal Lahir:</label>
+                        <input type="date" id="lahir" name="lahir">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Jenis Keanggotaan:</label>
+                        <input type="radio" id="pelajar" name="tipe" value="pelajar"> Pelajar</input>
+                        <br>
+                        <input type="radio" id="umum" name="tipe" value="umum"> Umum</input>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="foto">Unggah Foto Profil:</label>
+                        <input type="file" id="foto" name="foto">
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pendaftaran</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="dev-identity">Salsabila Nailafahdi | F1D02410135</p>
+    </footer>
+
+</body>
+</html>
