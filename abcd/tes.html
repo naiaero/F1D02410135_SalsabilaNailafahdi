@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Hypertext Markup Language</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+
+    <p>Ini teks dengan <span style="color: red;">warna merah</span></p>
+
+    <hr>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Jurusan</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Naila</td>
+                <td>666</td>
+                <td>Teknik Dirgantara</td>
+            </tr>
+
+            <tr>
+                <td>Fahdi</td>
+                <td>667</td>
+                <td>Aerospace Engineering</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="3">Total: 2 Mahasiswa</td>
+            </tr>
+        </tfoot>
+    </table>
+    <hr>
+    <table border="1">
+        <caption>Biodata</caption>
+        <tr>
+            <th colspan="2">Identitas</th>
+            <th rowspan="2">Foto</th>
+        </tr>
+        <tr>
+            <th>Nama</th>
+            <th>Umur</th>
+        </tr>
+        <tr>
+            <td>Naila</td>
+            <td>19</td>
+            <td>ini foto</td>
+        </tr>
+    </table>
+    <hr>
+    <form action="">
+        <label for="">nama</label>
+        <input type="text" name="" id="">
+        <button>submit</button>
+
+        <fieldset>
+            <label for="">email</label>
+            <input type="text">
+            <button>kirim</button>
+            <br>
+            <label for="foto">upload foto</label>
+            <input type="file" name="" id="" accept="image/*">
+            <br>
+            <label for="alamat">alamat</label> <br>
+            <textarea name="alamat" id="alamat" rows="4" cols="50"></textarea>
+        </fieldset>
+    </form>
+
+    <datalist>
+        <option value="Chrome">Chrome</option>
+        <option value="Firefox">Firefox</option>
+    </datalist>
+
+    <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/Y6_vy82Vo70?si=f_fz6H-dJOwgWEKG" 
+        frameborder="0" allowfullscreen>
+        <title>MV</title>
+    </iframe>
+
+    <hr>
+
+    <video width="640" height="360" controls autoplay muted loop>
+        <source src="https://www.youtube.com/embed/Y6_vy82Vo70?si=f_fz6H-dJOwgWEKG" type="video/mp4">
+        Browser
+    </video>
+
+    <audio controls>
+
+    </audio>
+
+    <hr>
+
+    <details>
+        <summary>Klik untuk melihat detail</summary>
+        <p>ini adalah konten tersembunyi yang muncul saat diklik</p>
+    </details>
+    <hr>
+    <details open>
+        <summary>Klik untuk melihat detail</summary>
+        <p>ini adalah konten tersembunyi yang muncul saat diklik</p>
+    </details>
+
+    <br><hr>
+
+    <label for="download">Download</label>
+    <progress id="download" value="12.7" max="100">12.7%</progress>
+    <br>
+    <label for="disk">Disk usage:</label>
+    <meter value="0.127" id="disk" min="0" max="1" low="0.3" high="0.8" optimum="0.5">12.7%</meter>
+
+    <br><hr><br>
+    <tt>Coding</tt>
+    <pre>Preformatted</pre>
+    <fieldset>fsd
+        <button>submit</button>
+    </fieldset>
+</body>
+</html>
